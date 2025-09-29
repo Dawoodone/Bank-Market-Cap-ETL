@@ -1,0 +1,4 @@
+2025-08-06 10:41:11 : ETL script started.
+2025-08-06 10:41:11 : Data extracted successfully.
+2025-08-06 10:41:14 : ETL script started.
+2025-08-06 10:41:15 : Data extracted successfully.
