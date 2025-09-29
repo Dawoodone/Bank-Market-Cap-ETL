@@ -1,7 +1,3 @@
-Got it 👍 Since you’ve done a **Bank Market ETL project** (I remember your earlier project: extracting top 10 banks by market cap from Wikipedia, converting to multiple currencies, and storing in CSV + SQLite with logging), here’s a **professional README.md** draft you can put directly on GitHub.
-
----
-
 # 📊 Bank Market ETL Project
 
 ## 📝 Project Overview
@@ -48,7 +44,6 @@ bank-market-etl/
 │   └── banks_market_cap.db     # SQLite output
 │
 │── etl_pipeline.py             # Main ETL script
-│── requirements.txt            # Python dependencies
 │── README.md                   # Project documentation
 │── logs/
 │   └── etl.log                 # Execution logs
